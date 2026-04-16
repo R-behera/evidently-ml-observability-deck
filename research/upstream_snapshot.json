@@ -1,0 +1,98 @@
+{
+  "upstream": {
+    "owner": "evidentlyai",
+    "repo": "evidently",
+    "source_url": "https://github.com/evidentlyai/evidently",
+    "local_path": "/Users/Rb/Documents/LLM based projects /sources/evidentlyai__evidently",
+    "branch": "main",
+    "default_branch": "main",
+    "commit": "eb5d82a4d423e4244de63f5ed5f5d63d0651c2ef",
+    "fork_requested": false,
+    "fork_result": ""
+  },
+  "audit": {
+    "file_count": 1237,
+    "text_file_count": 1152,
+    "top_suffixes": [
+      [
+        ".py",
+        804
+      ],
+      [
+        ".tsx",
+        242
+      ],
+      [
+        ".ipynb",
+        25
+      ],
+      [
+        ".ts",
+        19
+      ],
+      [
+        "<none>",
+        18
+      ],
+      [
+        ".json",
+        16
+      ],
+      [
+        ".md",
+        15
+      ],
+      [
+        ".yml",
+        13
+      ]
+    ],
+    "style_counts": {
+      "snake_case": 592,
+      "PascalCase": 146,
+      "other": 419,
+      "hidden": 17,
+      "kebab-case": 61,
+      "camelCase": 2
+    },
+    "token_hits": {
+      "TODO": [
+        "src/evidently/core/serialization.py",
+        "src/evidently/legacy/metric_results.py",
+        "src/evidently/cli/ui.py",
+        "src/evidently/cli/demo_project.py",
+        "src/evidently/presets/drift.py",
+        "src/evidently/legacy/utils/data_preprocessing.py",
+        "src/evidently/legacy/calculations/data_drift.py",
+        "src/evidently/legacy/calculations/data_quality.py"
+      ],
+      "FIXME": [
+        "src/evidently/legacy/collector/app.py"
+      ],
+      "XXX": [
+        "ui/pnpm-lock.yaml"
+      ]
+    },
+    "findings": [
+      "No dedicated docs directory detected for architecture or operations guidance.",
+      "No container packaging signal detected, which makes demos and deployment less portable.",
+      "Mixed filename conventions detected: PascalCase, kebab-case, snake_case.",
+      "Open maintenance markers detected: FIXME in 1 file(s), TODO in 17 file(s), XXX in 1 file(s).",
+      "Large files that may benefit from decomposition: ui/pnpm-lock.yaml (6177 lines), src/evidently/core/metric_types.py (1901 lines), src/evidently/legacy/tests/data_quality_tests.py (1776 lines)."
+    ],
+    "strengths": [
+      "Repository has a top-level README.",
+      "Repository appears to include a test surface.",
+      "Repository has GitHub Actions or another CI entry point."
+    ],
+    "largest_files": [
+      "ui/pnpm-lock.yaml (6177 lines)",
+      "src/evidently/core/metric_types.py (1901 lines)",
+      "src/evidently/legacy/tests/data_quality_tests.py (1776 lines)"
+    ],
+    "has_tests": true,
+    "has_docs": false,
+    "has_ci": true,
+    "has_docker": false
+  }
+}

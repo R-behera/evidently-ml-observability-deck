@@ -1,0 +1,15 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidently-ml-observability-deck"
+version = "0.1.0"
+description = "Build an observability deck for data drift, model quality, and LLM monitoring with stakeholder-friendly health narratives."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

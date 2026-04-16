@@ -1,0 +1,114 @@
+
+        <!doctype html>
+        <html lang="en">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Evidently ML Observability Deck</title>
+          <link rel="stylesheet" href="./styles.css">
+        </head>
+        <body class="surface-sand">
+          <div class="page layout-stack eyebrow-soft headline-compact modules-3 hero-align-center">
+            <section class="hero">
+              <div class="panel hero-copy">
+                <span class="eyebrow" data-health>Analytics Studio</span>
+                <h1 id="project-title">Evidently ML Observability Deck</h1>
+                <p id="project-summary" class="lead">Build an observability deck for data drift, model quality, and LLM monitoring with stakeholder-friendly health narratives.</p>
+                <ul id="project-tags" class="tag-list">
+                  <li>evidently</li><li>observability</li><li>mlops</li><li>monitoring</li>
+                </ul>
+              </div>
+              <div class="panel hero-side">
+                <div class="metric-grid">
+                  <article class='card'><span>Model Lift</span><strong>68%</strong><em>+6.4%</em></article>
+<article class='card'><span>Serving P95</span><strong>190ms</strong><em>-12ms</em></article>
+<article class='card'><span>Data Freshness</span><strong>4h</strong><em>steady</em></article>
+                </div>
+                <div class="mini-grid">
+                  <article class='mini-card'><span>Project Type</span><strong>ML</strong></article><article class='mini-card'><span>Domain</span><strong>ML and LLM Observability</strong></article><article class='mini-card'><span>Application</span><strong>Analytics Studio</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
+                </div>
+              </div>
+            </section>
+            <section class="app-grid">
+              <article class="panel module js-module span-normal">
+          <div class="module-header">
+            <span>Studio 01</span>
+            <h2>Opportunity Scorecard</h2>
+            <p>Score the current opportunity shape before deciding what to prioritize next.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;features&quot;: {
+    &quot;engagement_score&quot;: 142,
+    &quot;tenure_days&quot;: 390,
+    &quot;payment_miss_count&quot;: 0,
+    &quot;segment&quot;: &quot;mid_market&quot;,
+    &quot;priority_flag&quot;: false
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/score" data-input-mode="json">Score Opportunity</button>
+          </div>
+          <pre class="js-output">Opportunity score and top factors will appear here.</pre>
+        </article>
+<article class="panel module js-module span-wide">
+          <div class="module-header">
+            <span>Studio 02</span>
+            <h2>Metric Storyline</h2>
+            <p>Translate KPI movement into a concise summary for product, growth, or finance stakeholders.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;metrics&quot;: {
+    &quot;acquisition&quot;: 85.0,
+    &quot;activation&quot;: 72.0,
+    &quot;retention&quot;: 78.0,
+    &quot;revenue&quot;: 142.0
+  },
+  &quot;baseline&quot;: {
+    &quot;acquisition&quot;: 78.2,
+    &quot;activation&quot;: 66.24,
+    &quot;retention&quot;: 71.76,
+    &quot;revenue&quot;: 130.64
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/analyze" data-input-mode="json">Summarize Metrics</button>
+          </div>
+          <pre class="js-output">Metric storyline summary will appear here.</pre>
+        </article>
+<article class="panel module js-module span-normal">
+          <div class="module-header">
+            <span>Studio 03</span>
+            <h2>Decision Memo</h2>
+            <p>Generate the next action memo grounded in the project-specific context.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;prompt&quot;: &quot;Recommend the next best action for Evidently ML Observability Deck.&quot;,
+  &quot;features&quot;: {
+    &quot;engagement_score&quot;: 142,
+    &quot;tenure_days&quot;: 390,
+    &quot;payment_miss_count&quot;: 0,
+    &quot;segment&quot;: &quot;mid_market&quot;,
+    &quot;priority_flag&quot;: false
+  },
+  &quot;metrics&quot;: {
+    &quot;acquisition&quot;: 85.0,
+    &quot;activation&quot;: 72.0,
+    &quot;retention&quot;: 78.0,
+    &quot;revenue&quot;: 142.0
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Draft Memo</button>
+          </div>
+          <pre class="js-output">Decision memo will appear here.</pre>
+        </article>
+            </section>
+            <footer class="footer">
+              <span>ML and LLM Observability • ML • Analytics Studio</span>
+              <span>evidently-ml-observability-deck</span>
+            </footer>
+          </div>
+          <script id="bootstrap-data" type="application/json">{"project": {"slug": "evidently-ml-observability-deck", "title": "Evidently ML Observability Deck", "project_type": "ml", "domain": "ML and LLM Observability", "summary": "Build an observability deck for data drift, model quality, and LLM monitoring with stakeholder-friendly health narratives.", "tags": ["evidently", "observability", "mlops", "monitoring"]}, "app_archetype": "studio", "ui_profile": {"layout": "stack", "surface": "sand", "font_stack": "\"DM Sans\", \"Segoe UI\", sans-serif", "radius": 20, "shadow": 44, "eyebrow_style": "soft", "module_columns": 3, "hero_align": "center", "headline_mode": "compact"}, "app_modules": [{"label": "Studio 01", "title": "Opportunity Scorecard", "description": "Score the current opportunity shape before deciding what to prioritize next.", "endpoint": "/score", "input_mode": "json", "cta": "Score Opportunity", "prefill": "{\n  \"features\": {\n    \"engagement_score\": 142,\n    \"tenure_days\": 390,\n    \"payment_miss_count\": 0,\n    \"segment\": \"mid_market\",\n    \"priority_flag\": false\n  }\n}", "hint": "Opportunity score and top factors will appear here.", "span": "normal"}, {"label": "Studio 02", "title": "Metric Storyline", "description": "Translate KPI movement into a concise summary for product, growth, or finance stakeholders.", "endpoint": "/analyze", "input_mode": "json", "cta": "Summarize Metrics", "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 85.0,\n    \"activation\": 72.0,\n    \"retention\": 78.0,\n    \"revenue\": 142.0\n  },\n  \"baseline\": {\n    \"acquisition\": 78.2,\n    \"activation\": 66.24,\n    \"retention\": 71.76,\n    \"revenue\": 130.64\n  }\n}", "hint": "Metric storyline summary will appear here.", "span": "wide"}, {"label": "Studio 03", "title": "Decision Memo", "description": "Generate the next action memo grounded in the project-specific context.", "endpoint": "/recommend", "input_mode": "json", "cta": "Draft Memo", "prefill": "{\n  \"prompt\": \"Recommend the next best action for Evidently ML Observability Deck.\",\n  \"features\": {\n    \"engagement_score\": 142,\n    \"tenure_days\": 390,\n    \"payment_miss_count\": 0,\n    \"segment\": \"mid_market\",\n    \"priority_flag\": false\n  },\n  \"metrics\": {\n    \"acquisition\": 85.0,\n    \"activation\": 72.0,\n    \"retention\": 78.0,\n    \"revenue\": 142.0\n  }\n}", "hint": "Decision memo will appear here.", "span": "normal"}], "sample_features": {"engagement_score": 142, "tenure_days": 390, "payment_miss_count": 0, "segment": "mid_market", "priority_flag": false}, "sample_metrics": {"acquisition": 85.0, "activation": 72.0, "retention": 78.0, "revenue": 142.0}, "knowledge_base": ["Evidently ML Observability Deck is positioned as a ML and LLM Observability starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.", "The primary value proposition is: Build an observability deck for data drift, model quality, and LLM monitoring with stakeholder-friendly health narratives.", "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.", "Typical stakeholders include analytics, operations, product, and leadership teams working on evidently, observability, mlops, monitoring.", "Source paper: Evidently", "Official repo: https://github.com/evidentlyai/evidently", "Production differentiation focus: Turn upstream ml and llm observability capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."], "dashboard_metrics": [{"label": "Model Lift", "value": "68%", "delta": "+6.4%"}, {"label": "Serving P95", "value": "190ms", "delta": "-12ms"}, {"label": "Data Freshness", "value": "4h", "delta": "steady"}]}</script>
+          <script src="./app.js"></script>
+        </body>
+        </html>

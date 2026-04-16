@@ -1,0 +1,117 @@
+{
+  "slug": "evidently-ml-observability-deck",
+  "title": "Evidently ML Observability Deck",
+  "project_type": "ml",
+  "domain": "ML and LLM Observability",
+  "summary": "Build an observability deck for data drift, model quality, and LLM monitoring with stakeholder-friendly health narratives.",
+  "tags": [
+    "evidently",
+    "observability",
+    "mlops",
+    "monitoring"
+  ],
+  "accent": "#aec82c",
+  "secondary_accent": "#562ca9",
+  "dashboard_metrics": [
+    {
+      "label": "Model Lift",
+      "value": "68%",
+      "delta": "+6.4%"
+    },
+    {
+      "label": "Serving P95",
+      "value": "190ms",
+      "delta": "-12ms"
+    },
+    {
+      "label": "Data Freshness",
+      "value": "4h",
+      "delta": "steady"
+    }
+  ],
+  "sample_features": {
+    "engagement_score": 142,
+    "tenure_days": 390,
+    "payment_miss_count": 0,
+    "segment": "mid_market",
+    "priority_flag": false
+  },
+  "sample_metrics": {
+    "acquisition": 85.0,
+    "activation": 72.0,
+    "retention": 78.0,
+    "revenue": 142.0
+  },
+  "knowledge_base": [
+    "Evidently ML Observability Deck is positioned as a ML and LLM Observability starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
+    "The primary value proposition is: Build an observability deck for data drift, model quality, and LLM monitoring with stakeholder-friendly health narratives.",
+    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
+    "Typical stakeholders include analytics, operations, product, and leadership teams working on evidently, observability, mlops, monitoring.",
+    "Source paper: Evidently",
+    "Official repo: https://github.com/evidentlyai/evidently",
+    "Production differentiation focus: Turn upstream ml and llm observability capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+  ],
+  "research_key": "evidently-ml-observability-deck",
+  "research_score": 9.685,
+  "paper_title": "Evidently",
+  "paper_url": "https://github.com/evidentlyai/evidently",
+  "repo_url": "https://github.com/evidentlyai/evidently",
+  "repo_org": "evidentlyai",
+  "why_high_score": [
+    "Official or primary upstream repo with 7390 GitHub stars.",
+    "Active maintenance signal with recent push at 2026-03-30T12:37:28Z.",
+    "Evidently is \u200b\u200ban open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics."
+  ],
+  "differentiation_hooks": [
+    "Turn upstream ml and llm observability capabilities into a production-style application with operations-facing workflows.",
+    "Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.",
+    "Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+  ],
+  "app_archetype": "studio",
+  "ui_profile": {
+    "layout": "stack",
+    "surface": "sand",
+    "font_stack": "\"DM Sans\", \"Segoe UI\", sans-serif",
+    "radius": 20,
+    "shadow": 44,
+    "eyebrow_style": "soft",
+    "module_columns": 3,
+    "hero_align": "center",
+    "headline_mode": "compact"
+  },
+  "app_modules": [
+    {
+      "label": "Studio 01",
+      "title": "Opportunity Scorecard",
+      "description": "Score the current opportunity shape before deciding what to prioritize next.",
+      "endpoint": "/score",
+      "input_mode": "json",
+      "cta": "Score Opportunity",
+      "prefill": "{\n  \"features\": {\n    \"engagement_score\": 142,\n    \"tenure_days\": 390,\n    \"payment_miss_count\": 0,\n    \"segment\": \"mid_market\",\n    \"priority_flag\": false\n  }\n}",
+      "hint": "Opportunity score and top factors will appear here.",
+      "span": "normal"
+    },
+    {
+      "label": "Studio 02",
+      "title": "Metric Storyline",
+      "description": "Translate KPI movement into a concise summary for product, growth, or finance stakeholders.",
+      "endpoint": "/analyze",
+      "input_mode": "json",
+      "cta": "Summarize Metrics",
+      "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 85.0,\n    \"activation\": 72.0,\n    \"retention\": 78.0,\n    \"revenue\": 142.0\n  },\n  \"baseline\": {\n    \"acquisition\": 78.2,\n    \"activation\": 66.24,\n    \"retention\": 71.76,\n    \"revenue\": 130.64\n  }\n}",
+      "hint": "Metric storyline summary will appear here.",
+      "span": "wide"
+    },
+    {
+      "label": "Studio 03",
+      "title": "Decision Memo",
+      "description": "Generate the next action memo grounded in the project-specific context.",
+      "endpoint": "/recommend",
+      "input_mode": "json",
+      "cta": "Draft Memo",
+      "prefill": "{\n  \"prompt\": \"Recommend the next best action for Evidently ML Observability Deck.\",\n  \"features\": {\n    \"engagement_score\": 142,\n    \"tenure_days\": 390,\n    \"payment_miss_count\": 0,\n    \"segment\": \"mid_market\",\n    \"priority_flag\": false\n  },\n  \"metrics\": {\n    \"acquisition\": 85.0,\n    \"activation\": 72.0,\n    \"retention\": 78.0,\n    \"revenue\": 142.0\n  }\n}",
+      "hint": "Decision memo will appear here.",
+      "span": "normal"
+    }
+  ]
+}
