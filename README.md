@@ -1,19 +1,37 @@
-
-# Evidently ML Observability Deck
+# Claims Severity Drift Watch
 
 ![Demo Screenshot](demo/screenshot.png)
 
 ## Overview
-Build an observability deck for data drift, model quality, and LLM monitoring with stakeholder-friendly health narratives.
 
-This project is part of a 50-project portfolio covering data science, AI, LLM, RAG, and product analytics use cases across finance, health, retail, cybersecurity, developer tools, and enterprise workflows.
+Monitor claim severity models for drift, calibration changes, and segment-level degradation before business impact spreads.
 
-## Project Profile
-- Domain: ML and LLM Observability
+## Real-world problem
+
+- User: Claims analytics and model monitoring teams
+- Problem: Severity models drift quietly as repair costs, weather, and claim mix change, which can distort reserves and triage decisions.
+- Decision improved: Escalate drift and recalibration actions before reserve accuracy degrades materially.
+- KPI target: Reduce model drift surprises and protect reserve accuracy.
+
+## Why this matters
+
+This repo is positioned as a real product for a real team, not a framework-only demo. The goal is to show how research-backed AI, analytics, or graph systems become deployable workflows with docs, UI, screenshots, and business-facing outputs.
+
+## Project profile
+
+- Domain: Insurance Model Monitoring
 - Project type: `ml`
-- Tags: evidently, observability, mlops, monitoring
+- Tags: insurance, monitoring, drift, claims
 
-## Quick Start
+## Workflow
+
+1. Ingest the operational context for the user and case.
+2. Score risk, quality, or opportunity using the project API.
+3. Compare current signals against a business baseline.
+4. Generate a recommendation or operator brief for the next step.
+
+## Quick start
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate
@@ -24,7 +42,8 @@ uvicorn src.app.main:app --host 0.0.0.0 --port 8000 --reload
 
 Open `http://localhost:8000/` to use the interactive application.
 
-## Key Endpoints
+## Key endpoints
+
 - `GET /`
 - `GET /health`
 - `GET /bootstrap`
@@ -34,19 +53,10 @@ Open `http://localhost:8000/` to use the interactive application.
 - `POST /query`
 - `POST /recommend`
 
-## Structure
-```text
-evidently-ml-observability-deck/
-|- configs/
-|- data/
-|- demo/
-|- docs/
-|- scripts/
-|- src/app/
-|- src/app/web/
-|- tests/
-|- .github/workflows/
-|- Dockerfile
-|- docker-compose.yml
-|- Makefile
-```
+## Documentation
+
+- [Architecture](docs/architecture.md)
+- [Evaluation](docs/evaluation.md)
+- [Runbook](docs/runbook.md)
+- [Innovation memo](research/innovation_memo.md)
+- [Upstream audit](research/upstream_audit.md)

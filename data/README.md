@@ -1,4 +1,13 @@
+# Data notes
 
-# Data Notes
+This project is framed around `Insurance Model Monitoring`.
 
-This folder holds generated examples for Evidently ML Observability Deck. Run `python scripts/bootstrap_data.py` to create mock request and response payloads under `data/mock/`.
+## Intended inputs
+
+- Business or case context from the target user
+- Historical metrics or baseline comparisons
+- Retrieval or workflow context where relevant
+
+## Use-case reminder
+
+Severity models drift quietly as repair costs, weather, and claim mix change, which can distort reserves and triage decisions.

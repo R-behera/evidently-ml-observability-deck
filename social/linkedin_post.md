@@ -1,19 +1,16 @@
-Today I shipped **Evidently ML Observability Deck**, a research-backed ML and LLM Observability project inspired by **Evidently**.
+Shipped **Claims Severity Drift Watch** today.
 
-        What I changed from the base research or repo:
-        1. Turn upstream ml and llm observability capabilities into a production-style application with operations-facing workflows.
-2. Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.
-3. Connect model behavior to concrete business decisions so the project is easier to evaluate and present.
+This one is built around a real workflow for **Claims analytics and model monitoring teams**.
 
-I also reviewed the upstream repo and focused on gaps like: No dedicated docs directory detected for architecture or operations guidance.
+Problem:
+Severity models drift quietly as repair costs, weather, and claim mix change, which can distort reserves and triage decisions.
 
-        Why it matters:
-        - easier to demo
-        - easier to operate
-        - easier to explain to product, analytics, and engineering teams
+What it helps decide:
+Escalate drift and recalibration actions before reserve accuracy degrades materially.
 
-        Repo: https://github.com/R-behera/evidently-ml-observability-deck
-        Paper: https://github.com/evidentlyai/evidently
-        Screenshot: demo/screenshot.png
+Why that matters:
+Reduce model drift surprises and protect reserve accuracy.
 
-        #evidently #observability #mlops #monitoring #AI #MachineLearning #LLM #DataScience
+Repo: https://github.com/R-behera/evidently-ml-observability-deck
+
+#insurance #monitoring #drift #claims #AI #MachineLearning #DataScience
