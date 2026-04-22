@@ -1,106 +1,29 @@
-
-        <!doctype html>
-        <html lang="en">
-        <head>
-          <meta charset="utf-8">
-          <meta name="viewport" content="width=device-width, initial-scale=1">
-          <title>Claims Severity Drift Watch</title>
-          <link rel="stylesheet" href="./styles.css">
-        </head>
-        <body class="surface-sand">
-          <div class="page layout-stack eyebrow-soft headline-compact modules-3 hero-align-center">
-            <section class="hero">
-              <div class="panel hero-copy">
-                <span class="eyebrow" data-health>Signal Watchtower</span>
-                <h1 id="project-title">Claims Severity Drift Watch</h1>
-                <p id="project-summary" class="lead">Monitor claim severity models for drift, calibration changes, and segment-level degradation before business impact spreads.</p>
-                <ul id="project-tags" class="tag-list">
-                  <li>insurance</li><li>monitoring</li><li>drift</li><li>claims</li>
-                </ul>
-              </div>
-              <div class="panel hero-side">
-                <div class="metric-grid">
-                  <article class='card'><span>Drift Precision</span><strong>88%</strong><em>+6.3%</em></article>
-<article class='card'><span>Calibration Gap</span><strong>6%</strong><em>-1.9%</em></article>
-<article class='card'><span>Monitoring Cycle</span><strong>1.2h</strong><em>-0.4h</em></article>
-                </div>
-                <div class="mini-grid">
-                  <article class='mini-card'><span>Project Type</span><strong>ML</strong></article><article class='mini-card'><span>Domain</span><strong>Insurance Model Monitoring</strong></article><article class='mini-card'><span>Application</span><strong>Signal Watchtower</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
-                </div>
-              </div>
-            </section>
-            <section class="app-grid">
-              <article class="panel module js-module span-normal">
-          <div class="module-header">
-            <span>Monitor 01</span>
-            <h2>Drift Alert Score</h2>
-            <p>Score the current severity model state for drift and calibration risk.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;features&quot;: {
-    &quot;line_of_business&quot;: &quot;property&quot;,
-    &quot;region&quot;: &quot;Gulf&quot;,
-    &quot;repair_cost_index_shift&quot;: 0.17,
-    &quot;cat_event_cluster&quot;: true
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/score" data-input-mode="json">Score Drift</button>
-          </div>
-          <pre class="js-output">Drift score appears here.</pre>
-        </article>
-<article class="panel module js-module span-wide">
-          <div class="module-header">
-            <span>Monitor 02</span>
-            <h2>Calibration Delta Review</h2>
-            <p>Compare current monitoring results against the last stable production window.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;metrics&quot;: {
-    &quot;drift_alert_precision&quot;: 88.0,
-    &quot;calibration_gap&quot;: 6.0,
-    &quot;reserve_bias_drop&quot;: 3.0
-  },
-  &quot;baseline&quot;: {
-    &quot;drift_alert_precision&quot;: 81.7,
-    &quot;calibration_gap&quot;: 7.9,
-    &quot;reserve_bias_drop&quot;: 1.8
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/analyze" data-input-mode="json">Review Delta</button>
-          </div>
-          <pre class="js-output">Calibration review appears here.</pre>
-        </article>
-<article class="panel module js-module span-normal">
-          <div class="module-header">
-            <span>Monitor 03</span>
-            <h2>Reserve Risk Memo</h2>
-            <p>Draft the monitoring note for claims and reserving stakeholders.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;prompt&quot;: &quot;Write the reserve-risk memo for the current severity drift alert.&quot;,
-  &quot;features&quot;: {
-    &quot;line_of_business&quot;: &quot;property&quot;,
-    &quot;segment_drift&quot;: &quot;high&quot;
-  },
-  &quot;metrics&quot;: {
-    &quot;drift_alert_precision&quot;: 0.88,
-    &quot;calibration_gap&quot;: 0.06
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Draft Memo</button>
-          </div>
-          <pre class="js-output">Reserve-risk memo appears here.</pre>
-        </article>
-            </section>
-            <footer class="footer">
-              <span>Insurance Model Monitoring • ML • Signal Watchtower</span>
-              <span>evidently-ml-observability-deck</span>
-            </footer>
-          </div>
-          <script id="bootstrap-data" type="application/json">{"project": {"slug": "evidently-ml-observability-deck", "title": "Claims Severity Drift Watch", "project_type": "ml", "domain": "Insurance Model Monitoring", "summary": "Monitor claim severity models for drift, calibration changes, and segment-level degradation before business impact spreads.", "tags": ["insurance", "monitoring", "drift", "claims"]}, "app_archetype": "watchtower", "ui_profile": {"layout": "stack", "surface": "sand", "font_stack": "\"DM Sans\", \"Segoe UI\", sans-serif", "radius": 20, "shadow": 44, "eyebrow_style": "soft", "module_columns": 3, "hero_align": "center", "headline_mode": "compact"}, "app_modules": [{"label": "Monitor 01", "title": "Drift Alert Score", "description": "Score the current severity model state for drift and calibration risk.", "endpoint": "/score", "input_mode": "json", "cta": "Score Drift", "prefill": "{\n  \"features\": {\n    \"line_of_business\": \"property\",\n    \"region\": \"Gulf\",\n    \"repair_cost_index_shift\": 0.17,\n    \"cat_event_cluster\": true\n  }\n}", "hint": "Drift score appears here.", "span": "normal"}, {"label": "Monitor 02", "title": "Calibration Delta Review", "description": "Compare current monitoring results against the last stable production window.", "endpoint": "/analyze", "input_mode": "json", "cta": "Review Delta", "prefill": "{\n  \"metrics\": {\n    \"drift_alert_precision\": 88.0,\n    \"calibration_gap\": 6.0,\n    \"reserve_bias_drop\": 3.0\n  },\n  \"baseline\": {\n    \"drift_alert_precision\": 81.7,\n    \"calibration_gap\": 7.9,\n    \"reserve_bias_drop\": 1.8\n  }\n}", "hint": "Calibration review appears here.", "span": "wide"}, {"label": "Monitor 03", "title": "Reserve Risk Memo", "description": "Draft the monitoring note for claims and reserving stakeholders.", "endpoint": "/recommend", "input_mode": "json", "cta": "Draft Memo", "prefill": "{\n  \"prompt\": \"Write the reserve-risk memo for the current severity drift alert.\",\n  \"features\": {\n    \"line_of_business\": \"property\",\n    \"segment_drift\": \"high\"\n  },\n  \"metrics\": {\n    \"drift_alert_precision\": 0.88,\n    \"calibration_gap\": 0.06\n  }\n}", "hint": "Reserve-risk memo appears here.", "span": "normal"}], "sample_features": {"line_of_business": "property", "region": "Gulf", "repair_cost_index_shift": 0.17, "cat_event_cluster": true, "segment_drift": "high"}, "sample_metrics": {"drift_alert_precision": 0.88, "calibration_gap": 0.06, "reserve_bias_drop": 0.03, "monitoring_cycle_hours": 1.2}, "knowledge_base": ["User: claims analytics teams monitoring severity models.", "Primary pain: drift and calibration issues are found after reserves or triage performance degrade.", "Decision output: escalate, recalibrate, or retrain by segment.", "Business impact: better reserve accuracy and earlier drift intervention."], "dashboard_metrics": [{"label": "Drift Precision", "value": "88%", "delta": "+6.3%"}, {"label": "Calibration Gap", "value": "6%", "delta": "-1.9%"}, {"label": "Monitoring Cycle", "value": "1.2h", "delta": "-0.4h"}]}</script>
-          <script src="./app.js"></script>
-        </body>
-        </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claims Severity Drift Watch App</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <div id="scene" class="app-scene">
+    <header class="shell hero">
+      <div>
+        <span class="eyebrow">Insurance operations</span>
+        <h1>Claims Severity Drift Watch</h1>
+        <p>![Demo Screenshot](demo/screenshot.png)</p>
+      </div>
+      <aside class="status-card">
+        <div class="pill">API connected</div>
+        <div class="pill">claims reviewer</div>
+        <div class="pill">glass-atlas</div>
+      </aside>
+    </header>
+    <section id="metrics" class="grid metrics"></section>
+    <section id="signals" class="grid signals"></section>
+  </div>
+  <script>window.PROJECT_MANIFEST = {"slug": "evidently-ml-observability-deck", "title": "Claims Severity Drift Watch", "summary": "![Demo Screenshot](demo/screenshot.png)", "domain": "Insurance operations", "audience": "claims reviewer", "promise": "Turn document-heavy claims work into grounded, faster operational decisions.", "hero": ["Production-grade app scaffold with API, CI, tests, Docker, and GitHub Pages landing.", "3D landing surface designed for GitHub Pages and recruiter-friendly storytelling.", "App backend structured for local or container deployment without changing the product narrative."], "kpis": [{"label": "Workflow clarity", "value": "88%", "note": "Operator actions mapped to product stages"}, {"label": "Deployment posture", "value": "API + Docker", "note": "Local and containerized startup paths"}, {"label": "Presentation layer", "value": "3D Pages ready", "note": "Static GitHub landing page included"}], "stages": ["ingest", "validate", "analyze", "decide", "monitor"], "cards": [{"title": "Operator cockpit", "body": "One-screen surface for the claims reviewer to understand what matters first."}, {"title": "API contract", "body": "Structured endpoints for health, manifest, readiness, and showcase data."}, {"title": "Deployment path", "body": "Repository includes Docker, Compose, CI workflow, and a Pages-ready landing surface."}], "scene": "glass-atlas", "theme": {"bg": "#10070a", "surface": "#1b1116", "ink": "#fff2ec", "muted": "#c7a49b", "accent": "#ff8b61", "accent2": "#ffd166"}, "pages_url": "https://r-behera.github.io/evidently-ml-observability-deck/", "api_examples": {"health": {"status": "ok", "project": "evidently-ml-observability-deck"}, "readiness": {"api": "ready", "landing_page": "docs/index.html", "container": "Dockerfile present"}, "signals": [{"name": "Decision coverage", "status": "strong", "detail": "App and landing narrative aligned"}, {"name": "Operator context", "status": "strong", "detail": "Primary user anchored as claims reviewer"}, {"name": "Delivery path", "status": "ready", "detail": "Pages + containerized app scaffold generated"}]}};</script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

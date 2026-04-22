@@ -2,61 +2,34 @@
 
 ![Demo Screenshot](demo/screenshot.png)
 
-## Overview
+## What this repo now includes
 
-Monitor claim severity models for drift, calibration changes, and segment-level degradation before business impact spreads.
+- Production-style `FastAPI` application scaffold
+- API endpoints for manifest, readiness, and showcase signals
+- 3D immersive static landing page in `docs/` for GitHub Pages
+- Docker packaging, Compose file, smoke test, and CI workflow
 
-## Real-world problem
+## Primary audience
 
-- User: Claims analytics and model monitoring teams
-- Problem: Severity models drift quietly as repair costs, weather, and claim mix change, which can distort reserves and triage decisions.
-- Decision improved: Escalate drift and recalibration actions before reserve accuracy degrades materially.
-- KPI target: Reduce model drift surprises and protect reserve accuracy.
+claims reviewer
 
-## Why this matters
+## Domain
 
-This repo is positioned as a real product for a real team, not a framework-only demo. The goal is to show how research-backed AI, analytics, or graph systems become deployable workflows with docs, UI, screenshots, and business-facing outputs.
+Insurance operations
 
-## Project profile
-
-- Domain: Insurance Model Monitoring
-- Project type: `ml`
-- Tags: insurance, monitoring, drift, claims
-
-## Workflow
-
-1. Ingest the operational context for the user and case.
-2. Score risk, quality, or opportunity using the project API.
-3. Compare current signals against a business baseline.
-4. Generate a recommendation or operator brief for the next step.
-
-## Quick start
+## Run locally
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
 pip install -r requirements.txt
-python scripts/bootstrap_data.py
-uvicorn src.app.main:app --host 0.0.0.0 --port 8000 --reload
+uvicorn src.app.main:app --reload
 ```
 
-Open `http://localhost:8000/` to use the interactive application.
+## Surfaces
 
-## Key endpoints
+- App: `src/app/main.py`
+- Landing page: `docs/index.html`
+- GitHub Pages target: `https://r-behera.github.io/evidently-ml-observability-deck/`
 
-- `GET /`
-- `GET /health`
-- `GET /bootstrap`
-- `GET /project`
-- `POST /score`
-- `POST /analyze`
-- `POST /query`
-- `POST /recommend`
+## Production notes
 
-## Documentation
-
-- [Architecture](docs/architecture.md)
-- [Evaluation](docs/evaluation.md)
-- [Runbook](docs/runbook.md)
-- [Innovation memo](research/innovation_memo.md)
-- [Upstream audit](research/upstream_audit.md)
+See `docs/deployment.md` for a simple deployment path and GitHub Pages guidance.
